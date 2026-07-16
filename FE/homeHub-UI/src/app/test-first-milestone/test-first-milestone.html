@@ -1,0 +1,13 @@
+<h4>Validazione flusso completo frontend-backend-db (End-to-end)</h4>
+
+<button 
+  (click)="test()" 
+  [disabled]="loading">
+
+  {{ loading ? 'Test in corso...' : 'Effettua il Test' }}
+
+</button>
+
+<p *ngIf="message" class="response-message">
+  {{ message }}
+</p>
