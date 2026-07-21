@@ -36,6 +36,115 @@ object DatabaseSeeder {
             """
         )
 
+        // DEFAULT LIST
+
+        db.execSQL(
+            """
+            INSERT INTO ${DatabaseContract.Tables.MY_LISTS_LISTS}
+            (
+                name,
+                icon,
+                use_units,
+                position,
+                created_at,
+                updated_at
+            )
+            VALUES
+            (
+                'Spesa',
+                'shopping-cart',
+                1,
+                0,
+                datetime('now'),
+                datetime('now')
+            )
+            """
+        )
+
+        db.execSQL(
+            """
+            INSERT INTO ${DatabaseContract.Tables.MY_SPACE_CATEGORIES}
+            (
+                name,
+                icon,
+                position,
+                created_at,
+                updated_at
+            )
+            VALUES
+            (
+                'Tessere',
+                'credit-card',
+                0,
+                datetime('now'),
+                datetime('now')
+            )
+            """
+        )
+
+        db.execSQL(
+            """
+            INSERT INTO ${DatabaseContract.Tables.MY_SPACE_CATEGORIES}
+            (
+                name,
+                icon,
+                position,
+                created_at,
+                updated_at
+            )
+            VALUES
+            (
+                'Documenti',
+                'file-text',
+                1,
+                datetime('now'),
+                datetime('now')
+            )
+            """
+        )
+
+        db.execSQL(
+            """
+            INSERT INTO ${DatabaseContract.Tables.MY_SPACE_CATEGORIES}
+            (
+                name,
+                icon,
+                position,
+                created_at,
+                updated_at
+            )
+            VALUES
+            (
+                'Foto',
+                'image',
+                2,
+                datetime('now'),
+                datetime('now')
+            )
+            """
+        )
+
+        db.execSQL(
+            """
+            INSERT INTO ${DatabaseContract.Tables.MY_SPACE_CATEGORIES}
+            (
+                name,
+                icon,
+                position,
+                created_at,
+                updated_at
+            )
+            VALUES
+            (
+                'Altro',
+                'folder',
+                3,
+                datetime('now'),
+                datetime('now')
+            )
+            """
+        )
+
         // APP CONFIG UPDATE
 
         db.execSQL(

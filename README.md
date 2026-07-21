@@ -1,10 +1,11 @@
 # Home Hub
 Home Hub è un'applicazione Android pensata per essere eseguita su un tablet domestico sempre acceso e accessibile tramite browser da qualsiasi altro dispositivo (non solo Android) presente nella stessa rete locale (il collegamento può avvenire tramite indirizzo IP del dispositivo che ospita l'applicazione oppure, se configurato all'interno della rete domestica, tramite hostname personalizzato).
 
-L'obiettivo è creare un hub centralizzato per la gestione di attività quotidiane, condiviso tra i componenti della famiglia e accessibile tramite smartphone, oltre che tramite il tablet stesso; le funzionalità principali previste nella prima versione del prodotto sono:
-- Task Manager con notifiche
-- Lista della Spesa
-- Bacheca condivisa (post-it)
+L'obiettivo è creare un hub centralizzato per la gestione di attività quotidiane, condiviso tra i componenti della famiglia e accessibile tramite smartphone, oltre che tramite il tablet stesso; nella prima versione del prodotto l'app sarà suddivisa in 4 moduli, ognuno con le proprie funzionalità:
+- myTasks: un calendario di eventi con notifiche;
+- myLists: un contenitore di "liste" di ogni tipo (lista spesa, lista invitati, ecc);
+- myNotes: un bacheca di "note" per condividere informazioni quotidiane o archiviarne altre;
+- mySpace: un contenitore di file suddiviso per categorie (dove condividere e conservare img, pdf e qualsiasi altro doc rilevante)
 
 Successivamente verranno aggiunte le seguenti funzionalità:
 - Assistente AI (con supporto vocale) per la consultazione dei post-it, delle attività, della lista della spesa e per l'ottenimento di statistiche e riepiloghi personalizzati.
@@ -68,8 +69,6 @@ SQLite è stato scelto perché rappresenta la soluzione di persistenza locale na
 ## Struttura del progetto
 
 ```
-com.example.homehub
-
 ├── apiRoutes
 ├── controllers
 ├── services

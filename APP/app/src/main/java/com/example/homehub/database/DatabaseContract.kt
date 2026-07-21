@@ -8,9 +8,14 @@ object DatabaseContract {
 
         const val TEST = "test"
 
-        // Altre tabelle
+        const val MY_NOTES_NOTES = "myNotes_notes"
 
-        // ESEMPIO:
-        // const val TASKS = "tasks"
+        const val MY_LISTS_LISTS = "myLists_lists"
+
+        const val MY_LISTS_ITEMS = "myLists_items"
+
+        const val MY_SPACE_CATEGORIES = "mySpace_categories"
+
+        const val MY_SPACE_FILES = "mySpace_files"
     }
 }

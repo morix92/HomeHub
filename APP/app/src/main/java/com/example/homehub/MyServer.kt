@@ -47,16 +47,35 @@ class MyServer(port: Int) : NanoHTTPD(port) {
                 }
 
                 "/manifest.json" -> {
-                    val json = """
-                    ...
-                """.trimIndent()
+					val json = """
+						{
+						  "name": "Home Hub",
+						  "short_name": "HomeHub",
+						  "start_url": "/",
+						  "display": "standalone",
+						  "background_color": "#ffffff",
+						  "theme_color": "#ffffff",
+						  "icons": [
+							{
+							  "src": "/icon.png",
+							  "sizes": "192x192",
+							  "type": "image/png"
+							},
+							{
+							  "src": "/icon.png",
+							  "sizes": "512x512",
+							  "type": "image/png"
+							}
+						  ]
+						}
+					""".trimIndent()
 
-                    newFixedLengthResponse(
-                        Response.Status.OK,
-                        "application/json",
-                        json
-                    )
-                }
+					newFixedLengthResponse(
+						Response.Status.OK,
+						"application/json",
+						json
+					)
+				}
 
                 "/" -> {
                     serveAsset("web/index.html")
